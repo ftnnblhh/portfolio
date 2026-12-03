@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Fatin Nabilah Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">FATIN.DEV</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="academic.html">Academic</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div style="margin-bottom: 2rem;">
+      <span class="hero-tag">EXPERIENCE &amp; SNAPSHOTS</span>
+      <h1 style="font-size: 2.3rem; margin: 0.4rem 0;">Work &amp; Life <span style="color: var(--accent);">Gallery</span></h1>
+      <p style="color: var(--text-muted); max-width: 650px;">
+        Moments from my IT industrial training at Majlis Bandaraya Pasir Gudang and my hands-on experience working as a vet nurse.
+      </p>
+    </div>
+
+    <!-- Tab Penukar Kategori (Terus bersambung dengan js/script.js) -->
+    <div class="filter-bar">
+      <button class="filter-btn media-tab active" data-target="panel-intern">IT Internship (MBPG)</button>
+      <button class="filter-btn media-tab" data-target="panel-vet">Vet Nurse Experience</button>
+    </div>
+
+    <!-- PANEL 1: Galeri Internship MBPG -->
+    <section id="panel-intern" class="media-panel" style="display: block;">
+      <div style="margin-bottom: 1.5rem;">
+        <span class="hero-tag">INDUSTRIAL TRAINING</span>
+        <h3 style="font-size: 1.4rem; margin-top: 0.3rem;">Majlis Bandaraya Pasir Gudang (MBPG)</h3>
+        <p style="color: var(--text-muted); font-size: 0.92rem; margin-top: 0.3rem;">
+          Snapshots of system development, technical support, and daily ICT operations during my industrial training.
+        </p>
+      </div>
+
+      <div class="intern-showcase-grid">
+        
+        <!-- KOLUM KIRI: Gambar Menegak Coding Sistem Arkib -->
+        <div class="card" style="display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <span class="hero-tag">SISTEM ARKIB DIGITAL &bull; MBPG</span>
+            <h3 style="margin: 0.3rem 0 1rem;">System Development &amp; Testing</h3>
+            <div class="tall-img-box">
+              <!-- Pastikan nama fail gambar laptop tadi sama dengan src di bawah -->
+              <img src="assets/images/intern-1.jpeg" alt="Coding Sistem Arkib Digital" />
+            </div>
+          </div>
+          <div style="margin-top: 1rem;">
+            <h4>Back-End &amp; Database Coding</h4>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.4rem; line-height: 1.6;">
+              Developing and testing PHP &amp; MySQL modules in VS Code for the internal digital archiving and file request system.
+            </p>
+          </div>
+        </div>
+
+        <!-- KOLUM KANAN: Banyak Gambar untuk Technical & IT Support -->
+        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+          
+          <!-- Kad Atas: 4 Gambar IT Support (Grid 2x2) -->
+          <div class="card">
+            <span class="hero-tag">ICT OPERATIONS &bull; MBPG</span>
+            <h3 style="margin: 0.3rem 0 1rem;">Technical &amp; IT Support</h3>
+            
+            <div class="mini-photo-grid">
+              <div class="mini-photo-item">
+                <img src="assets/images/support-1.jpeg" alt="Batch PC Formatting" />
+                <span>Batch PC Formatting</span>
+              </div>
+              <div class="mini-photo-item">
+                <img src="assets/images/support-2.jpeg" alt="Meeting Room Setup" />
+                <span>Meeting Room Setup</span>
+              </div>
+              <div class="mini-photo-item">
+                <img src="assets/images/support-3.jpeg" alt="LAN Cabling and Testing" />
+                <span>LAN Cabling &amp; Testing</span>
+              </div>
+              <div class="mini-photo-item">
+                <img src="assets/images/support-4.jpeg" alt="IT Asset Storage Transfer" />
+                <span>IT Asset Storage</span>
+              </div>
+            </div>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 1rem; line-height: 1.6;">
+              Handled hands-on ICT support tasks across council departments, including batch PC formatting, meeting room display setups, LAN cable crimping and testing, and transferring old PC units to the council storage facility.
+            </p>
+          </div>
+          </div>
+
+          <!-- Kad Bawah: 2 Gambar Aktiviti Jabatan (Grid 1x2) -->
+          <div class="card">
+            <span class="hero-tag">TEAM &amp; OPERATIONS &bull; MBPG</span>
+            <h3 style="margin: 0.3rem 0 1rem;">Departmental Collaboration &amp; Admin</h3>
+
+            <div class="mini-photo-grid">
+              <div class="mini-photo-item">
+                <img src="assets/images/admin-1.jpeg" alt="Document and File Review" />
+                <span>Documentation &amp; File Review</span>
+              </div>
+              <div class="mini-photo-item">
+                <img src="assets/images/admin-2.jpeg" alt="IT Department Team MBPG" style="object-position: top;" />
+                <span>IT Department Team (MBPG)</span>
+              </div>
+            </div>
+
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 1rem; line-height: 1.6;">
+              Working closely with the IT Department team on document reviews, departmental records, and participating in official department events at MBPG.
+            </p>
+          </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 2: Galeri Vet Nurse -->
+    <section id="panel-vet" class="media-panel" style="display: none;">
+      <div style="margin-bottom: 1.5rem;">
+        <span class="hero-tag">HANDS-ON EXPERIENCE</span>
+        <h3 style="font-size: 1.4rem; margin-top: 0.3rem;">Vet Nurse &amp; Animal Care</h3>
+        <p style="color: var(--text-muted); font-size: 0.92rem; margin-top: 0.3rem;">
+          Hands-on clinical assistance, inpatient monitoring, and daily operations in a veterinary clinic experience that later inspired my CatStay system.
+        </p>
+      </div>
+
+      <div class="intern-showcase-grid">
+        
+        <!-- KOLUM KIRI: Gambar Menegak Semasa Membantu Pembedahan -->
+        <div class="card" style="display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <span class="hero-tag">CLINICAL PRACTICE</span>
+            <h3 style="margin: 0.3rem 0 1rem;">Surgical &amp; Treatment Assistance</h3>
+            <div class="tall-img-box">
+              <img src="assets/images/vet-1.jpeg" alt="Assisting in Veterinary Surgery" />
+            </div>
+          </div>
+          <div style="margin-top: 1rem;">
+            <h4>Assisting Veterinary Procedures</h4>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.4rem; line-height: 1.6;">
+              Supporting the veterinarian during minor surgical procedures, maintaining sterile handling, and ensuring patient stability throughout treatment.
+            </p>
+          </div>
+        </div>
+
+        <!-- KOLUM KANAN: 4 Gambar Penjagaan & Operasi Klinik -->
+        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+          
+          <!-- Kad Atas: Rawatan Wad & Persediaan Alatan -->
+          <div class="card">
+            <span class="hero-tag">WARD &amp; STERILIZATION</span>
+            <h3 style="margin: 0.3rem 0 1rem;">Inpatient Care &amp; Instrument Prep</h3>
+            
+            <div class="mini-photo-grid">
+              <div class="mini-photo-item">
+                <img src="assets/images/vet-2.jpeg" alt="Inpatient IV Fluid Care" />
+                <span>Inpatient &amp; IV Fluid Care</span>
+              </div>
+              <div class="mini-photo-item">
+                <img src="assets/images/vet-3.jpeg" alt="Surgical Instrument Preparation" />
+                <span>Surgical Instrument Prep</span>
+              </div>
+            </div>
+
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 1rem; line-height: 1.6;">
+              Monitoring hospitalized cats on IV drips, checking recovery progress, and cleaning, sorting, and preparing surgical instruments for clinical use.
+            </p>
+          </div>
+
+          <!-- Kad Bawah: Persediaan Prosedur & Pasukan Klinik -->
+          <div class="card">
+            <span class="hero-tag">CLINIC OPERATIONS</span>
+            <h3 style="margin: 0.3rem 0 1rem;">Operation Procedure &amp; Clinic Team</h3>
+
+            <div class="mini-photo-grid">
+              <div class="mini-photo-item">
+                <img src="assets/images/vet-4.jpeg" alt="Pre-Procedure Patient Preparation" />
+                <span>Operation Procedure</span>
+              </div>
+              <div class="mini-photo-item">
+                <img src="assets/images/vet-5.jpeg" alt="Veterinary Clinic Team" style="object-position: top;" />
+                <span>Clinic Team Gathering</span>
+              </div>
+            </div>
+
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 1rem; line-height: 1.6;">
+              Preparing patients prior to medical procedures and working alongside a supportive veterinary clinic team.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Fatin Nabilah Binti Khairil Anuar | Bachelor of Computer Science (Software Development), UTeM
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

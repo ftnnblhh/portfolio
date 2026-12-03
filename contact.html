@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Fatin Nabilah</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">FATIN.DEV</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="academic.html">Academic</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Contact &amp; Inquiries</h1>
+    <p class="section-subtitle">
+      Reach out for internship opportunities, software project collaborations, or technical discussions.
+    </p>
+
+    <div class="grid-2">
+      <!-- Kolum Kiri: Maklumat Perhubungan -->
+      <div class="card">
+        <h2 style="color: var(--accent); margin-bottom: 1rem;">Direct Contact Details</h2>
+        <p style="margin-bottom: 0.8rem;">
+          <strong>Full Name:</strong><br />
+          <span style="color: var(--text-muted);">Fatin Nabilah Binti Khairil Anuar</span>
+        </p>
+        <p style="margin-bottom: 0.8rem;">
+          <strong>University Email:</strong><br />
+          <span style="color: var(--text-muted);">b032510576@student.utem.edu.my</span>
+        </p>
+        <p style="margin-bottom: 0.8rem;">
+          <strong>Base Location:</strong><br />
+          <span style="color: var(--text-muted);">Durian Tunggal, Melaka / Pasir Gudang, Johor</span>
+        </p>
+        <p style="margin-bottom: 1.5rem;">
+          <strong>Academic Affiliation:</strong><br />
+          <span style="color: var(--text-muted);">FTMK, Universiti Teknikal Malaysia Melaka (UTeM)</span>
+        </p>
+        <a href="projects.html" class="btn btn-outline">Review All Projects</a>
+      </div>
+
+      <!-- Kolum Kanan: Borang Interaktif (Constraints & Feedback) -->
+      <div class="card">
+        <h2 style="color: var(--accent); margin-bottom: 1rem;">Send a Message</h2>
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="senderName">Your Name *</label>
+            <input type="text" id="senderName" placeholder="e.g., Ahmad Zulkifli" />
+            <div id="nameError" class="error-text">Constraint: Please enter at least 2 characters for your name.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="senderEmail">Email Address *</label>
+            <input type="email" id="senderEmail" placeholder="e.g., recruiter@company.com" />
+            <div id="emailError" class="error-text">Constraint: Please enter a valid email address containing '@' and a domain.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="senderMessage">Message *</label>
+            <textarea id="senderMessage" rows="4" placeholder="Write your inquiry here (minimum 10 characters)..."></textarea>
+            <div id="msgError" class="error-text">Constraint: Message must be at least 10 characters long.</div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message &rarr;</button>
+
+          <div id="successBanner" class="success-banner">
+            <strong>Feedback:</strong> Thank you! Your message has been validated and sent to Fatin Nabilah.
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Fatin Nabilah Binti Khairil Anuar | Bachelor of Computer Science (Software Development), UTeM
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
